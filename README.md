@@ -20,16 +20,11 @@ Logística, AUC 0,8425).
 
 [![Assista à apresentação do projeto](https://img.youtube.com/vi/xWhNMGmJcuc/maxresdefault.jpg)](https://www.youtube.com/watch?v=xWhNMGmJcuc)
 
-### Endpoints em produção (Google Cloud Run + Streamlit Cloud)
+### Ambiente em nuvem e execução local
 
-| Interface | URL |
-|---|---|
-| API — Swagger UI | https://telco-churn-api-502244006899.us-central1.run.app/docs |
-| Frontend — Streamlit | https://churn-streamlit-906993905770.southamerica-east1.run.app |
-
-> Credenciais de acesso: **usuário** `user` · **senha** `user123`
+> **Nota:** Os endpoints publicados anteriormente no **Google Cloud Run** (API FastAPI) e **Streamlit** foram desativados após a demonstração para evitar custos recorrentes de infraestrutura em nuvem.
 >
-> **Para testar via Swagger UI:** acesse o link da API, clique em **POST /login**, execute com as credenciais acima e copie o `access_token` retornado. Em seguida, clique no botão **Authorize** (🔒) no topo da página, cole o token no campo `Value` e confirme. A partir daí todos os endpoints estarão liberados para uso.
+> Para ver a aplicação em funcionamento, assista ao **vídeo de apresentação acima** ou suba a API e o frontend localmente seguindo a seção [Quickstart](#quickstart) (Swagger UI em `http://localhost:8000/docs` e Streamlit em `http://localhost:8501`).
 
 ---
 
@@ -111,7 +106,7 @@ make train       # treina o modelo com os dados processados
 
 ```bash
 # 1. Clonar, instalar dependências e configurar .env
-git clone <repo-url>
+git clone https://github.com/eeyamazaki/telco-churn-mlp.git
 cd telco-churn-mlp
 make setup
 # Edite o JWT_SECRET em .env antes de continuar
@@ -260,4 +255,4 @@ telco-churn-mlp/
 - [x] Plano de monitoramento (`docs/monitoring-plan.md`)
 - [x] ADRs de decisões arquiteturais (`docs/decisions/`)
 - [x] Vídeo de apresentação STAR (5 min)
-- [x] Deploy em nuvem — API (Google Cloud Run) + frontend (Streamlit Cloud)
+- [x] Deploy em nuvem — API (Google Cloud Run) + frontend (Streamlit Cloud) *(desativado pós-demo para controle de custos)*
